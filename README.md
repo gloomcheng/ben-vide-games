@@ -49,4 +49,4 @@ If you enjoy Ben and Charlotte's creative projects and would like to support the
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the LICENSE file for details. Fonts on the home page: subsets of Huninn (粉圓) and Bpmf Huninn, SIL Open Font License 1.1, see [FONT-LICENSE.txt](FONT-LICENSE.txt).

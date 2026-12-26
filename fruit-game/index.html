@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Catch the Fruits!</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="../mario.css" />
     <link rel="stylesheet" href="../touch.css" />
   </head>
   <body>
-    <h1>Catch the Fruits! 🧺</h1>
+    <h1>Catch the Fruits!</h1>
     <p class="by">Designed by Ben</p>
     <div class="score-container">
       <div class="score">Score: <span id="score">0</span></div>
-      <div class="lives">Lives: <span id="lives">❤️❤️❤️</span></div>
+      <div class="lives">Lives: <span id="lives"><i class="pix heart"></i><i class="pix heart"></i><i class="pix heart"></i></span></div>
     </div>
     <div class="game-container">
-      <div id="basket">🧺</div>
+      <div id="basket" role="img" aria-label="basket"></div>
     </div>
     <div class="controls">
       <button id="start">Start Game!</button>
       <div class="instructions">
         <p>← → Use arrow keys to move basket</p>
-        <p>Catch these fruits: 🍎 🍌 🍊 🍇 🍓</p>
+        <p>Catch these fruits: <i class="pix apple" role="img" aria-label="apple"></i><i class="pix banana-icon" role="img" aria-label="banana-icon"></i><i class="pix orange" role="img" aria-label="orange"></i><i class="pix grape" role="img" aria-label="grape"></i><i class="pix strawberry" role="img" aria-label="strawberry"></i></p>
       </div>
     </div>
     <script src="script.js"></script>

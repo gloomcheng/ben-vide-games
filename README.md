@@ -6,16 +6,16 @@ A collection of games and coding projects created by Ben Chen, my nephew who att
 
 Some projects also include ideas from his sister, Charlotte Chen, who attends [Nanzih Experimental Elementary School](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114733). She has her own collection too: [Charlotte's Vibe Games](https://github.com/gloomcheng/charlotte-vibe-games).
 
-## 🎮 遊戲 Games
+## 遊戲 Games
 
 點遊戲名稱就能玩，不用安裝，用電腦玩最順。Click a name to play in your browser. A computer works best.
 
 | 遊戲 Game | 怎麼玩 How to play | 考驗什麼 What it trains |
 |---|---|---|
-| [Catch the Fruits! 🧺](https://gloomcheng.github.io/ben-vide-games/fruit-game/) | 用 ← → 移動籃子接水果，漏掉三個就結束。Move the basket with ← → and catch the fruit. | 預測水果會掉在哪裡 Predicting where things land |
-| [Memory Game 🐶](https://gloomcheng.github.io/ben-vide-games/memory-game/) | 翻開卡片，找出四對一樣的動物。Flip the cards and find four pairs of animals. | 記憶力 Memory |
-| [Monkey Jump! 🐒](https://gloomcheng.github.io/ben-vide-games/monkey-game/) | 用 ← → 移動，按空白鍵跳上平台拿香蕉。Move with ← →, jump with Space, collect bananas. | 抓準起跳的時機 Timing |
-| [Whack A Mole! 🦔](https://gloomcheng.github.io/ben-vide-games/whack-a-mole/) | 30 秒內點中越多越好。Click as many as you can in 30 seconds. | 反應速度 Reaction speed |
+| [Catch the Fruits!](https://gloomcheng.github.io/ben-vide-games/fruit-game/) | 用 ← → 或手指移動籃子接水果，漏掉三個就結束。Move the basket with ← → or your finger. | 預測水果會掉在哪裡 Predicting where things land |
+| [Memory Game](https://gloomcheng.github.io/ben-vide-games/memory-game/) | 翻開卡片，找出四對一樣的動物。Flip the cards and find four pairs of animals. | 記憶力 Memory |
+| [Monkey Jump!](https://gloomcheng.github.io/ben-vide-games/monkey-game/) | 用 ← → 移動、空白鍵起跳，手機按畫面上的按鈕。Move with ← → and jump with Space, or use the on-screen buttons. | 抓準起跳的時機 Timing |
+| [Whack A Mole!](https://gloomcheng.github.io/ben-vide-games/whack-a-mole/) | 30 秒內點中越多越好。Click as many as you can in 30 seconds. | 反應速度 Reaction speed |
 
 ## AI 寫給 Ben 的話
 

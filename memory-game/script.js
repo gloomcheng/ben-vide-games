@@ -32,7 +32,7 @@ function checkForMatch() {
         disableCards();
         if (matches === 4) {
             setTimeout(() => {
-                alert('Congratulations! You won! 🎉');
+                alert('Congratulations! You won!');
             }, 500);
         }
     } else {

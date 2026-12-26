@@ -61,7 +61,7 @@ function endGame() {
     clearInterval(gameTimer);
     holes.forEach(hole => hole.classList.remove('up'));
     startButton.disabled = false;
-    alert(`Game Over! Your score is ${score}! 🎉`);
+    alert(`Game Over! Your score is ${score}!`);
 }
 
 function bonk(e) {

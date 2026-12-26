@@ -2,7 +2,7 @@
 .touch, .touch body { overscroll-behavior: none; }
 .touch body {
   min-height: 0;
-  padding: 8px;
+  padding: 8px 8px 28px;
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
@@ -26,13 +26,14 @@
   padding: 0;
   font-size: 30px;
   border-radius: 18px;
-  background: #fff;
-  color: #2E4053;
-  border: 3px solid #2E4053;
+  background: #e8372c;
+  color: #fff;
+  border: 3px solid #1a1030;
   box-shadow: 0 5px 0 #2E4053;
   touch-action: none;
 }
-.touch .pad .jump { flex: 1.5; background: #FFD93D; }
+.touch .pad .jump { flex: 1.5; background: #3fbf3f; }
+.pad .pix { width: 36px; height: 36px; pointer-events: none; }
 .touch .pad button.held { transform: translateY(4px); box-shadow: 0 1px 0 #2E4053; }
 
 @media (orientation: landscape) and (max-height: 500px) {

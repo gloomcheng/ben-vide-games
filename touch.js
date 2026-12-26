@@ -11,9 +11,9 @@
     const pad = document.createElement('div');
     pad.className = 'pad';
     pad.innerHTML =
-      '<button class="left" data-key="ArrowLeft" aria-label="Left">◀</button>' +
-      '<button class="right" data-key="ArrowRight" aria-label="Right">▶</button>' +
-      '<button class="jump" data-key=" " data-code="Space" aria-label="Jump">⬆️</button>';
+      '<button class="left" data-key="ArrowLeft" aria-label="Left"><i class="pix arrow-left"></i></button>' +
+      '<button class="right" data-key="ArrowRight" aria-label="Right"><i class="pix arrow-right"></i></button>' +
+      '<button class="jump" data-key=" " data-code="Space" aria-label="Jump"><i class="pix arrow-up"></i></button>';
     game.after(pad);
     pad.querySelectorAll('button').forEach((button) => {
       const { key, code = key } = button.dataset;
@@ -31,7 +31,7 @@
       ['pointerup', 'pointercancel', 'lostpointercapture'].forEach((type) => button.addEventListener(type, release));
       button.addEventListener('contextmenu', (event) => event.preventDefault());
     });
-    help.innerHTML = '<p>Hold ◀ ▶ to move, tap ⬆️ to jump!</p>';
+    help.innerHTML = '<p>Hold the arrows to move, tap up to jump!</p>';
   }
 
   const basket = document.getElementById('basket');
@@ -49,7 +49,7 @@
       follow(event);
     });
     game.addEventListener('pointermove', follow);
-    help.innerHTML = '<p>👆 Slide your finger to move the basket</p><p>🍎 🍌 🍊 🍇 🍓</p>';
+    help.innerHTML = '<p>Slide your finger to move the basket</p>';
   }
 
   // Shrink the board until everything fits on one screen. The games still see

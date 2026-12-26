@@ -9,7 +9,7 @@
 <meta property="og:description" content="接水果、翻牌、猴子跳跳、打地鼠。說出點子，和 AI 一起做出來。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gloomcheng.github.io/ben-vide-games/">
-<meta property="og:image" content="https://gloomcheng.github.io/ben-vide-games/images/share.png">
+<meta property="og:image" content="https://gloomcheng.github.io/ben-vide-games/images/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="接水果、翻牌、猴子跳跳、打地鼠四個遊戲">
@@ -94,31 +94,47 @@ footer{background:var(--ink);color:var(--white);padding:56px 0 64px}
 footer a:focus-visible{outline-color:var(--banana)}
 footer p+p{margin-top:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+/* One side-scrolling world: sky, clouds, a brick floor under all four games. */
+.pix{display:inline-block;width:1em;height:1em;image-rendering:pixelated}
+.world{background:url(art/brick.svg) left bottom/48px 24px repeat-x,#5cb8ff}
+.w2{background-color:#7cc8ff}.w3{background-color:#5cb8ff}.w4{background-color:#7cc8ff}
+.stage::before,.stage::after{content:"";position:absolute;z-index:1;width:clamp(90px,13vw,190px);aspect-ratio:26/10;background:url(art/cloud.svg) center/contain no-repeat;pointer-events:none}
+.stage::before{left:3%;top:26%}.stage::after{right:4%;top:12%}
+.name{color:#fff;-webkit-text-stroke:8px var(--ink);paint-order:stroke fill}
+.go{background:#e8372c;border:4px solid var(--ink);border-radius:8px;box-shadow:0 6px 0 var(--ink)}
+.w2 i{border:4px solid var(--ink);border-radius:8px}
+.w2 i.back{background:url(art/question.svg) center/cover no-repeat;border:0;border-radius:0}
+.w3 .pl{height:24px;border-radius:0;background:url(art/brick.svg) left/48px 24px repeat-x;box-shadow:0 0 0 3px var(--ink)}
+.w4 .hole{width:74%;height:38%;border-radius:0;background:url(art/pipe.svg) center/100% 100% no-repeat}
+.w4 .clip{left:0;right:0;top:0;bottom:36%;border-radius:0}
+.w4 .ml{bottom:-8%}
+.skills li>span .pix{display:block}
+footer{background:url(art/brick.svg) left top/48px 24px repeat-x,var(--ink);padding-top:72px}
 </style>
 </head>
 <body>
 <header class="stage">
   <div class="title"><h1>Ben 的遊戲</h1><p><span class="line">他說出點子，</span><span class="line">和 AI 一起做出四個遊戲。</span></p></div>
-  <a class="world w1" href="fruit-game/"><span class="play"><span class="scene" aria-hidden="true"><i class="f1">🍎</i><i class="f2">🍌</i><i class="f3">🍓</i><i class="bk">🧺</i></span><span class="name">接水果</span><span class="go">開始玩</span></span></a>
-  <a class="world w2" href="memory-game/"><span class="play"><span class="scene" aria-hidden="true"><i>🐶</i><i class="back">?</i><i class="back">?</i><i>🐶</i></span><span class="name">翻牌</span><span class="go">開始玩</span></span></a>
-  <a class="world w3" href="monkey-game/"><span class="play"><span class="scene" aria-hidden="true"><i class="pl"></i><i class="pl p2"></i><i class="bn">🍌</i><i class="mk">🐒</i></span><span class="name"><span class="z">猴</span>子跳跳</span><span class="go">開始玩</span></span></a>
-  <a class="world w4" href="whack-a-mole/"><span class="play"><span class="scene" aria-hidden="true"><i class="hole"></i><span class="clip"><i class="ml">🦔</i></span></span><span class="name">打地<span class="z">鼠</span></span><span class="go">開始玩</span></span></a>
+  <a class="world w1" href="fruit-game/"><span class="play"><span class="scene" aria-hidden="true"><i class="f1"><img class="pix" src="art/apple.svg" alt=""></i><i class="f2"><img class="pix" src="art/banana.svg" alt=""></i><i class="f3"><img class="pix" src="art/strawberry.svg" alt=""></i><i class="bk"><img class="pix" src="art/basket.svg" alt=""></i></span><span class="name">接水果</span><span class="go">開始玩</span></span></a>
+  <a class="world w2" href="memory-game/"><span class="play"><span class="scene" aria-hidden="true"><i><img class="pix" src="art/dog.svg" alt=""></i><i class="back"></i><i class="back"></i><i><img class="pix" src="art/dog.svg" alt=""></i></span><span class="name">翻牌</span><span class="go">開始玩</span></span></a>
+  <a class="world w3" href="monkey-game/"><span class="play"><span class="scene" aria-hidden="true"><i class="pl"></i><i class="pl p2"></i><i class="bn"><img class="pix" src="art/banana.svg" alt=""></i><i class="mk"><img class="pix" src="art/monkey.svg" alt=""></i></span><span class="name"><span class="z">猴</span>子跳跳</span><span class="go">開始玩</span></span></a>
+  <a class="world w4" href="whack-a-mole/"><span class="play"><span class="scene" aria-hidden="true"><span class="clip"><i class="ml"><img class="pix" src="art/mole.svg" alt=""></i></span><i class="hole"></i></span><span class="name">打地<span class="z">鼠</span></span><span class="go">開始玩</span></span></a>
 </header>
 
 <main>
 <section class="skills"><div class="wrap">
   <h2>四個遊戲，四種本<span class="z">領</span></h2>
-  <p class="lead">用電腦玩最順，接水果和<span class="z">猴</span>子跳跳要用<span class="z">鍵盤</span>。</p>
+  <p class="lead">電腦和手機都可以玩。</p>
   <ul>
-    <li><span aria-hidden="true">🧺</span><h3><span class="z">預測</span></h3><p>按左右鍵移動<span class="z">籃</span>子。先看水果會掉在哪裡，<span class="z">漏</span>掉三個就結束。</p></li>
-    <li><span aria-hidden="true">🐶</span><h3><span class="z">記憶</span></h3><p>一次翻開兩張牌，記住位置，找出四對一樣的動物。</p></li>
-    <li><span aria-hidden="true">🐒</span><h3>抓<span class="z">準</span>時機</h3><p>按左右鍵移動，按空白鍵起跳。踩穩平台，拿到<span class="z">香蕉</span>。</p></li>
-    <li><span aria-hidden="true">🦔</span><h3><span class="z">反應󠇡</span>快</h3><p>三十秒內，地<span class="z">鼠</span>一探頭就點下去。</p></li>
+    <li><span aria-hidden="true"><img class="pix" src="art/basket.svg" alt=""></span><h3><span class="z">預測</span></h3><p>用左右鍵或手指移動<span class="z">籃</span>子。先看水果會掉在哪裡，<span class="z">漏</span>掉三個就結束。</p></li>
+    <li><span aria-hidden="true"><img class="pix" src="art/dog.svg" alt=""></span><h3><span class="z">記憶</span></h3><p>一次翻開兩張牌，記住位置，找出四對一樣的動物。</p></li>
+    <li><span aria-hidden="true"><img class="pix" src="art/monkey.svg" alt=""></span><h3>抓<span class="z">準</span>時機</h3><p>按左右鍵移動，按空白鍵或跳的按鈕起跳。踩穩平台，拿到<span class="z">香蕉</span>。</p></li>
+    <li><span aria-hidden="true"><img class="pix" src="art/mole.svg" alt=""></span><h3><span class="z">反應󠇡</span>快</h3><p>三十秒內，地<span class="z">鼠</span>一探頭就點下去。</p></li>
   </ul>
 </div></section>
 
 <section class="letter"><div class="wrap">
-  <div class="lucky"><button type="button" aria-label="吃一根幸運香蕉"><span>🍌</span></button><output aria-live="polite">按按看</output></div>
+  <div class="lucky"><button type="button" aria-label="吃一根幸運香蕉"><span><img class="pix" src="art/banana.svg" alt=""></span></button><output aria-live="polite">按按看</output></div>
   <div>
     <h2>AI 寫給 Ben 的話</h2>
     <p>Ben：</p>

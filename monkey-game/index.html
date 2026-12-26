@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Monkey Jump!</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="../mario.css" />
     <link rel="stylesheet" href="../touch.css" />
   </head>
   <body>
-    <h1>Monkey Jump! 🐒</h1>
+    <h1>Monkey Jump!</h1>
     <p class="by">Designed by Ben</p>
     <div class="score-container">
-      <div class="score">Bananas: <span id="score">0</span> 🍌</div>
-      <div class="high-score">Best: <span id="highScore">0</span> 🍌</div>
+      <div class="score">Bananas: <span id="score">0</span> <i class="pix banana-icon" role="img" aria-label="bananas"></i></div>
+      <div class="high-score">Best: <span id="highScore">0</span> <i class="pix banana-icon" role="img" aria-label="bananas"></i></div>
     </div>
     <div class="game-container">
-      <div id="monkey">🐒</div>
+      <div id="monkey" role="img" aria-label="monkey"></div>
     </div>
     <div class="controls">
       <button id="start">Start Game!</button>
       <div class="instructions">
-        <p>Press SPACE to jump! 🚀</p>
-        <p>Collect bananas 🍌 and don't fall!</p>
+        <p>Press SPACE to jump!</p>
+        <p>Collect bananas <i class="pix banana-icon" role="img" aria-label="bananas"></i> and don't fall!</p>
       </div>
     </div>
     <script src="script.js"></script>

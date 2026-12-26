@@ -32,7 +32,6 @@ function createPlatform(x, y) {
 function createBanana(x, y) {
     const banana = document.createElement('div');
     banana.className = 'banana';
-    banana.textContent = '🍌';
     banana.style.left = x + 'px';
     banana.style.bottom = y + 'px';
     gameContainer.appendChild(banana);
@@ -177,7 +176,7 @@ function startGame() {
 function endGame() {
     isPlaying = false;
     startButton.disabled = false;
-    alert(`Game Over! You collected ${score} bananas! 🍌`);
+    alert(`Game Over! You collected ${score} bananas!`);
 }
 
 document.addEventListener('keydown', handleKeyPress);

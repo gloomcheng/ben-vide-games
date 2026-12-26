@@ -9,13 +9,12 @@ let lives = 3;
 let isPlaying = false;
 let gameLoop;
 let basketPosition = 175; // Half of game width (400/2) minus half of basket width
-const fruits = ['🍎', '🍌', '🍊', '🍇', '🍓'];
+const fruits = ['apple', 'banana-icon', 'orange', 'grape', 'strawberry'];
 
 function createFruit() {
     const fruit = document.createElement('div');
-    fruit.className = 'fruit';
-    fruit.textContent = fruits[Math.floor(Math.random() * fruits.length)];
-    fruit.style.left = Math.random() * (gameContainer.offsetWidth - 30) + 'px';
+    fruit.className = 'fruit ' + fruits[Math.floor(Math.random() * fruits.length)];
+    fruit.style.left = Math.random() * (gameContainer.offsetWidth - 38) + 'px';
     gameContainer.appendChild(fruit);
 
     const animation = fruit.animate([
@@ -69,7 +68,7 @@ function checkCollision(fruit) {
 }
 
 function updateLives() {
-    livesDisplay.textContent = '❤️'.repeat(lives);
+    livesDisplay.innerHTML = '<i class="pix heart"></i>'.repeat(Math.max(0, lives));
 }
 
 function moveBasket(direction) {
@@ -115,7 +114,7 @@ function startGame() {
 function endGame() {
     isPlaying = false;
     clearInterval(gameLoop);
-    alert(`Game Over! Your score: ${score} 🎉`);
+    alert(`Game Over! Your score: ${score}`);
     startButton.disabled = false;
 }
 

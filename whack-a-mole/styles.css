@@ -95,3 +95,9 @@ button:disabled {
     font-weight: bold;
     color: #2c3e50;
 }
+
+/* The mole pops out of a pipe */
+.hole { background: none; border-radius: 0; }
+.hole::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 44px; background: url(../art/pipe.svg) center / 100% 100% no-repeat; pointer-events: none; z-index: 1; }
+.mole { height: 68px; left: 0; bottom: -70px; background: url(../art/mole.svg) center bottom / 68px 68px no-repeat; image-rendering: pixelated; }
+.hole.up .mole { bottom: 36px; }

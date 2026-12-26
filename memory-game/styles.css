@@ -103,3 +103,9 @@ button:hover {
     font-weight: bold;
     color: #2c3e50;
 }
+
+/* Pixel pictures */
+.card-front { background: url(../art/question.svg) center / cover no-repeat; box-shadow: none; border-radius: 0; }
+.card-back { background-color: #fff; border: 4px solid var(--ink); border-radius: 6px; box-shadow: none; }
+.card-back .pix { width: 78%; height: 78%; }
+.card.matched .card-back { background-color: #b8f27a; }

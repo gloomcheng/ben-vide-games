@@ -59,7 +59,7 @@
     const width = game.offsetWidth;
     const height = game.offsetHeight;
     const last = [...document.body.children].filter((el) => el.tagName !== 'SCRIPT' && getComputedStyle(el).position !== 'fixed').pop();
-    const others = last.getBoundingClientRect().bottom + scrollY + 10 - height;
+    const others = last.getBoundingClientRect().bottom + scrollY + parseFloat(getComputedStyle(document.body).paddingBottom) + 4 - height;
     // Not innerWidth: a phone zooms out to show a too-wide board, and that grows it.
     const { clientWidth, clientHeight } = document.documentElement;
     const scale = Math.min(1, (clientWidth - 16) / width, Math.max(0.4, (clientHeight - others) / height));

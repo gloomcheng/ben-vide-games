@@ -111,6 +111,17 @@ footer p+p{margin-top:12px}
 .w4 .ml{bottom:-8%}
 .skills li>span .pix{display:block}
 footer{background:url(art/brick.svg) left top/48px 24px repeat-x,var(--ink);padding-top:72px}
+/* Phones: one game to a row. */
+@media(max-width:600px){
+  .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
+  .stage::before,.stage::after{display:none}
+  .stage .title{grid-area:auto;background:#5cb8ff}
+  .stage .world{grid-column:1;grid-row:auto;display:block;padding:28px 20px 56px}
+  .stage .scene{margin:0 auto 14px;height:200px;width:min(100%,260px);font-size:88px}
+  .stage .w2 .scene{width:180px}
+  .name{font-size:40px}
+  .stage .w1 .f3{top:10%}
+}
 </style>
 </head>
 <body>

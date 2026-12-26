@@ -96,6 +96,7 @@ footer p+p{margin-top:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 /* One side-scrolling world: sky, clouds, a brick floor under all four games. */
 .pix{display:inline-block;width:1em;height:1em;image-rendering:pixelated}
+@media(max-width:900px){.stage::after{display:none}}
 .world{background:url(art/brick.svg) left bottom/48px 24px repeat-x,#5cb8ff}
 .w2{background-color:#7cc8ff}.w3{background-color:#5cb8ff}.w4{background-color:#7cc8ff}
 .stage::before,.stage::after{content:"";position:absolute;z-index:1;width:clamp(90px,13vw,190px);aspect-ratio:26/10;background:url(art/cloud.svg) center/contain no-repeat;pointer-events:none}

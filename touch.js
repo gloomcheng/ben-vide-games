@@ -27,6 +27,8 @@
         if (!button.classList.contains('held')) return;
         button.classList.remove('held');
         press('keyup', key, code);
+        // Letting go of one arrow must not stop the other one still held down.
+        pad.querySelectorAll('.held:not(.jump)').forEach((other) => press('keydown', other.dataset.key, other.dataset.key));
       };
       ['pointerup', 'pointercancel', 'lostpointercapture'].forEach((type) => button.addEventListener(type, release));
       button.addEventListener('contextmenu', (event) => event.preventDefault());

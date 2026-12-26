@@ -88,3 +88,10 @@ button:disabled {
     50% { transform: scale(0.9); }
     100% { transform: scale(1); }
 }
+
+.by {
+    margin: -8px 0 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #2c3e50;
+}

@@ -96,3 +96,10 @@ button {
 button:hover {
     background-color: #FF5252;
 }
+
+.by {
+    margin: -8px 0 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #2c3e50;
+}

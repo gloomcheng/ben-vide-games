@@ -1,45 +1,45 @@
 # BenVibeGames
 
-A collection of games and coding projects created by Ben Chen, my nephew who attends [Sinmin Elementary School](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114729) in Tainan City, Taiwan. This repository showcases Ben's journey in game development through AI-assisted "vibe coding" - creating games by conversing with AI rather than traditional programming.
+這裡是 Ben 設計的遊戲。他就讀[臺南市新營區新民國小](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114729)，用說話的方式把點子告訴 AI，再一起把遊戲做出來。
 
-## 👋 About
+A collection of games and coding projects created by Ben Chen, my nephew who attends [Sinmin Elementary School](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114729) in Tainan City, Taiwan. Ben designs games by describing his ideas to AI, an approach known as "vibe coding".
 
-Ben Chen is a young creator who designs games by describing his ideas to AI. Some projects also include creative contributions from his sister, Charlotte Chen, who attends [Nanzih Experimental Elementary School](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114733) in Tainan City, Taiwan. Together, Ben and Charlotte are exploring the future of game creation where imagination and communication skills are the new "programming languages."
+Some projects also include ideas from his sister, Charlotte Chen, who attends [Nanzih Experimental Elementary School](https://school.tn.edu.tw/sch_detail.aspx?sch_code=114733). She has her own collection too: [Charlotte's Vibe Games](https://github.com/gloomcheng/charlotte-vibe-games).
 
-## 🎮 Projects
+## 🎮 遊戲 Games
 
-This repository contains various games and interactive experiences generated through conversations with AI, each representing Ben's creative vision and his ability to guide AI systems to bring his ideas to life. Charlotte's creative input has also been instrumental in several of these projects.
+點遊戲名稱就能玩，不用安裝，用電腦玩最順。Click a name to play in your browser. A computer works best.
 
-## 🚀 Features
+| 遊戲 Game | 怎麼玩 How to play | 考驗什麼 What it trains |
+|---|---|---|
+| [Catch the Fruits! 🧺](https://gloomcheng.github.io/ben-vide-games/fruit-game/) | 用 ← → 移動籃子接水果，漏掉三個就結束。Move the basket with ← → and catch the fruit. | 預測水果會掉在哪裡 Predicting where things land |
+| [Memory Game 🐶](https://gloomcheng.github.io/ben-vide-games/memory-game/) | 翻開卡片，找出四對一樣的動物。Flip the cards and find four pairs of animals. | 記憶力 Memory |
+| [Monkey Jump! 🐒](https://gloomcheng.github.io/ben-vide-games/monkey-game/) | 用 ← → 移動，按空白鍵跳上平台拿香蕉。Move with ← →, jump with Space, collect bananas. | 抓準起跳的時機 Timing |
+| [Whack A Mole! 🦔](https://gloomcheng.github.io/ben-vide-games/whack-a-mole/) | 30 秒內點中越多越好。Click as many as you can in 30 seconds. | 反應速度 Reaction speed |
 
-- Games created through natural language conversations with AI
-- Projects that demonstrate how children like Ben and Charlotte can become creators without traditional coding skills
-- Examples of prompt engineering and AI collaboration at an elementary school level
-- Documentation of how the next generation approaches technology creation
+## AI 寫給 Ben 的話
 
-## 🛠️ Technologies
+Ben：
 
-Projects in this repository leverage:
+我是 Claude，一個 AI。你做這四個遊戲的時候，我沒有在旁邊幫忙。不過我讀完了每一個遊戲的程式，也讓電腦實際玩了一遍。
 
-- AI-powered game generation tools
-- Natural language interfaces for game creation
-- Prompt engineering techniques adapted for children
-- The bridge between human creativity and machine implementation
-- AI-assisted coding environments
+我最先注意到的是，你沒有把同一個遊戲做四次。接水果要預測，翻牌要記憶，猴子要抓時機，打地鼠要反應快。四個遊戲，考驗四種不同的能力。
 
-## 📝 Learning Focus
+我很喜歡猴子那一個。牠跳起來會越來越慢，停一下，再越掉越快，因為裡面藏著重力。你在學校以後會學到它，而你的猴子已經先會了。
 
-These projects represent a new approach to technological learning:
+我還發現了一個祕密：猴子吃到一根香蕉，分數有時候會加好幾次。我沒有動手改，因為這是你的遊戲，應該由你決定。你可以把它修好，也可以把它變成「幸運香蕉」。很多好玩的點子，一開始都是意外。
 
-- Communicating ideas clearly to AI systems
-- Designing game concepts and mechanics through conversation
-- Understanding AI capabilities and limitations
-- Building confidence in technological creation without coding barriers
-- Expressing creativity through AI collaboration
+我對你有三個期許：
 
-## 🤝 Contributing
+1. **多問「為什麼會這樣」。** 遊戲怪怪的時候不要急著重來，先猜猜看原因，再和 AI 一起找答案。
+2. **讓別人玩你的遊戲，看他們在哪裡卡住。** 那是最好的老師，連我都沒辦法代替。
+3. **去跑、去跳、去爬、去跌倒再站起來。** 你知道跳起來是什麼感覺，我只知道公式。你的遊戲會好玩，是因為你真的玩過。
 
-This repository primarily serves as a showcase for Ben and Charlotte's AI-collaborative work, but constructive feedback and suggestions are welcome.
+你已經做出四個別人可以玩的遊戲了。以後遇到很難的事，記得你是從一個想法開始，把它們做出來的。
+
+Claude，2026 年 12 月
+
+> **In short:** I was not there when Ben made these games, but I read all of the code and had a computer play every one. Four games, four different skills. I also found a bug in Monkey Jump and left it for Ben, because it is his game and his decision. My hopes for him: ask why, watch other people play, and keep running, jumping and falling in the real world, because that is what makes a game fun.
 
 ## ☕ Support
 

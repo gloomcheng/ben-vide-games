@@ -53,23 +53,4 @@
     game.addEventListener('pointermove', follow);
     help.innerHTML = '<p>Slide your finger to move the basket</p>';
   }
-
-  // Shrink the board until everything fits on one screen. The games still see
-  // its original size, so their sums do not change.
-  const fit = () => {
-    game.style.transform = game.style.margin = '';
-    const width = game.offsetWidth;
-    const height = game.offsetHeight;
-    const last = [...document.body.children].filter((el) => el.tagName !== 'SCRIPT' && getComputedStyle(el).position !== 'fixed').pop();
-    const others = last.getBoundingClientRect().bottom + scrollY + parseFloat(getComputedStyle(document.body).paddingBottom) + 4 - height;
-    // Not innerWidth: a phone zooms out to show a too-wide board, and that grows it.
-    const { clientWidth, clientHeight } = document.documentElement;
-    const scale = Math.min(1, (clientWidth - 16) / width, Math.max(0.4, (clientHeight - others) / height));
-    game.style.transform = `scale(${scale})`;
-    const side = (width * (scale - 1)) / 2;
-    game.style.margin = `0 ${side}px ${height * (scale - 1)}px`;
-  };
-  addEventListener('resize', fit);
-  addEventListener('load', fit);
-  fit();
 })();

@@ -102,7 +102,7 @@ footer p+p{margin-top:12px}
 .stage::before,.stage::after{content:"";position:absolute;z-index:1;width:clamp(90px,13vw,190px);aspect-ratio:26/10;background:url(art/cloud.svg) center/contain no-repeat;pointer-events:none}
 .stage::before{left:3%;top:26%}.stage::after{right:4%;top:12%}
 .name{color:#fff;-webkit-text-stroke:8px var(--ink);paint-order:stroke fill}
-.go{background:#e8372c;border:4px solid var(--ink);border-radius:8px;box-shadow:0 6px 0 var(--ink)}
+.go{white-space:nowrap;background:#e8372c;border:4px solid var(--ink);border-radius:8px;box-shadow:0 6px 0 var(--ink)}
 .w2 i{border:4px solid var(--ink);border-radius:8px}
 .w2 i.back{background:url(art/question.svg) center/cover no-repeat;border:0;border-radius:0}
 .w3 .pl{height:24px;border-radius:0;background:url(art/brick.svg) left/48px 24px repeat-x;box-shadow:0 0 0 3px var(--ink)}
@@ -170,6 +170,26 @@ document.querySelector('.lucky button').onclick = () => {
   let n = 3 + Math.floor(Math.random() * 5);
   timer = setInterval(() => { score += 10; out.textContent = score + ' 分'; if (--n <= 0) clearInterval(timer); }, 90);
 };
+</script>
+<script>
+// Big titles never stick out of the screen, even when the phone enlarges all text.
+const titles = document.querySelectorAll('h1, h2, .name, .hero h1 span, .door b');
+function fitTitles() {
+  for (const el of titles) {
+    el.style.fontSize = '';
+    const box = el.closest('.world, .door') || el.parentElement;
+    for (let i = 0; i < 4; i++) {
+      const text = document.createRange();
+      text.selectNodeContents(el);
+      const wide = text.getBoundingClientRect().width, room = Math.min(box.clientWidth, document.documentElement.clientWidth) - 24;
+      if (wide <= room) break;
+      el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * room / wide) + 'px';
+    }
+  }
+}
+addEventListener('resize', fitTitles);
+document.fonts.ready.then(fitTitles);
+fitTitles();
 </script>
 </body>
 </html>

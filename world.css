@@ -7,7 +7,7 @@ body {
   font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
   color: var(--ink);
 }
-body::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 24px; background: url(art/brick.svg) left / 48px 24px repeat-x; z-index: -1; }
+body::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 24px; background: url(art/brick.svg) left / 48px 24px repeat-x; pointer-events: none; }
 h1 { color: #fff; -webkit-text-stroke: 7px var(--ink); paint-order: stroke fill; text-shadow: 0 5px 0 var(--ink); }
 .by, .score, .time, .score-container, .high-score, .lives {
   color: #fff; font-weight: bold;
@@ -36,3 +36,37 @@ button#start:disabled { background: #b9c2d6; }
 .arrow-left { background-image: url(art/left.svg); }
 .arrow-right { background-image: url(art/right.svg); }
 .arrow-up { background-image: url(art/up.svg); }
+
+/* One screen at every size: fit.js scales .fit inside .screen. */
+html { overflow: hidden; overscroll-behavior: none; }
+body { margin: 0; padding: 0; min-height: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+.screen { position: fixed; inset: 6px 6px 28px; overflow: hidden; }
+.fit { position: absolute; left: 50%; top: 50%; display: flex; flex-direction: column; align-items: center; width: max-content; padding: 4px 6px 8px; }
+.fit h1 { margin: 0 0 4px; font-size: 2.2em; white-space: nowrap; }
+.fit .by { margin: 0 0 6px; }
+.fit .score, .fit .score-container { margin: 0 0 8px; }
+.fit .game-container { flex-shrink: 0; }
+.fit .controls { margin-top: 8px; }
+.fit #start, .fit #restart { margin-top: 10px; }
+.fit .controls #start { margin-top: 0; }
+.fit .instructions { margin: 10px 0 0; white-space: nowrap; }
+.fit .instructions p { margin: 2px 0; }
+
+/* Sideways phone: words and buttons beside the board, thumbs at both ends. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .fit {
+    display: grid; align-content: center; justify-items: center; align-items: center; column-gap: 14px;
+    grid-template-columns: repeat(4, auto);
+    grid-template-areas: "title title board jump" "by by board jump" "score score board jump" "start start board jump" "left right board jump";
+  }
+  .fit h1 { grid-area: title; white-space: normal; max-width: 7em; text-align: center; }
+  .fit .by { grid-area: by; }
+  .fit .score, .fit .score-container { grid-area: score; flex-direction: column; align-items: center; gap: 2px; }
+  .fit .game-container { grid-area: board; }
+  .fit .controls, .fit > #start, .fit > #restart { grid-area: start; }
+  .fit .instructions { display: none; }
+  .fit .pad { display: contents; }
+  .fit .pad .left { grid-area: left; width: 84px; }
+  .fit .pad .right { grid-area: right; width: 84px; }
+  .fit .pad .jump { grid-area: jump; align-self: end; width: 110px; }
+}
